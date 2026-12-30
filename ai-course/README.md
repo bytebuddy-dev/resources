@@ -1,0 +1,16 @@
+# Learn AI from Zero (2027): the code
+
+The full code from each episode. You don't need it to follow the videos, but if you're curious, run it yourself:
+
+1. Install [Node.js](https://nodejs.org) (any recent version).
+2. Download a file below.
+3. Run `node <file name>` in a terminal.
+
+| Episode | What it does | Code |
+|---|---|---|
+| Ep 2 · How AI actually learns | A tiny spam filter that learns from its own mistakes (guess, check, nudge, repeat) | [ep02-learn.js](ep02-learn.js) |
+| Ep 3 · How AI reads your words | A tiny tokenizer that finds its own word pieces by gluing the most common letter pairs | [ep03-tokenizer.js](ep03-tokenizer.js) |
+
+Try changing the example messages or the training words and run it again.
+
+Videos: [▶ Learn AI from Zero playlist on YouTube](https://www.youtube.com/@bytebuddydev)
