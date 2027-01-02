@@ -14,6 +14,7 @@ The full code from each episode. You don't need it to follow the videos, but if 
 | Ep 5 · Prompts that actually work | The 5-ingredient prompt recipe and a template to copy | [ep05-prompt-recipe.md](ep05-prompt-recipe.md) |
 | Ep 6 · How AI understands meaning | Search your notes by meaning, not words, with a small free embedding model. Run `npm install @huggingface/transformers` first | [ep06-search.mjs](ep06-search.mjs) |
 | Ep 7 · Make AI read YOUR documents (RAG) | A tiny RAG app: finds the right piece of a handbook by meaning, then a small free chat model answers from it (or says "I don't know"). Runs on a laptop, no API key. Run `npm install @huggingface/transformers` first (first run downloads about 1 GB of models) | [ep07-rag.mjs](ep07-rag.mjs) |
+| Ep 8 · AI agents (model + tools + loop) | A tiny agent: a small free model asks for tools (search a handbook, a calculator), your code runs them, and it loops until it answers. Runs on a laptop, no API key. Run `npm install @huggingface/transformers` first (first run downloads about 1.2 GB) | [ep08-agent.mjs](ep08-agent.mjs) |
 
 Try changing the example messages or the training words and run it again.
 
